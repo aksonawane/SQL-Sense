@@ -1,0 +1,72 @@
+venv/
+venv\
+node_modules/
+SQLSense-frontend/node_modules/
+.env.local
+.env
+.next/
+dist/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+/.vscode/
+*.db
+sqlsense.db
+.DS_Store
+/.idea/# Node.js
+node_modules/
+.env
+
+# Python (if you're using a Python backend like FastAPI or Flask)
+__pycache__/
+*.pyc
+.env
+
+# VS Code
+.vscode/
+
+# MacOS
+.DS_Store
+
+# Logs
+*.log
+*.db
+
+# Others
+*.sqlite3
+sqlsense.db
+
+
+*.replit
+*.toml
+*.lock
+
+
+# Node.js
+node_modules/
+.env
+
+# Python (if you're using a Python backend like FastAPI or Flask)
+__pycache__/
+*.pyc
+.env
+
+# VS Code
+.vscode/
+
+# MacOS
+.DS_Store
+
+# Logs
+*.log
+*.db
+
+# Others
+*.sqlite3
+sqlsense.db
+
+
+*.replit
+*.toml
+*.lock
